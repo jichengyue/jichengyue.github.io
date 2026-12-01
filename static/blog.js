@@ -61,18 +61,10 @@
       const verse = s.verse ? '<div class="verse">'+s.verse.map(line=>'<p>'+safe(line)+'</p>').join('')+'</div>' : ''
       return '<section id="part-'+i+'"><h2>'+safe(s.heading)+'</h2>'+s.paragraphs.map(x=>'<p>'+safe(x)+'</p>').join('')+verse+(s.code?'<pre><code>'+safe(s.code)+'</code></pre>':'')+'</section>'
     }).join('')
-    const original = p.original
-    let originalSection = ''
-    if (original && /^https:\/\//.test(original.url)) {
-      const link = '<a class="text-link" href="'+safe(original.url)+'" target="_blank" rel="noopener noreferrer">'+safe(original.label)+' · 阅读全文 '+icon('arrow-up-right')+'</a>'
-      const frame = '<iframe title="'+safe(p.title)+'原文" src="'+safe(original.url)+'" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-popups" loading="lazy"></iframe>'
-      originalSection = '<section id="part-original" class="original-source"><h2>原文</h2>'+link+frame+'</section>'
-    }
     const source=p.source && /^https?:\/\//.test(p.source.url)?'<p class="source">延伸阅读 · <a href="'+safe(p.source.url)+'" target="_blank" rel="noopener noreferrer">'+safe(p.source.label)+' ↗</a></p>':''
     const author = p.poet ? '原作 · '+safe(p.poet) : '季程跃'
     const intro = p.poet ? '' : '<p class="lead">'+safe(p.summary)+'</p>'
-    const originalNav = originalSection ? '<button type="button" data-part="original">原文</button>' : ''
-    return '<div class="reading-layout"><article class="reading">'+back+'<div class="article-tag"><a href="#/topic/'+c.id+'">'+tag(c)+'</a></div><h1>'+safe(p.title)+'</h1><div class="byline"><span>'+author+'</span>'+meta(p)+'</div>'+originalSection+intro+sections+source+'<a class="back end-back" href="#/topic/'+c.id+'">'+icon('arrow-left')+'回到'+safe(c.name)+'栏目</a></article><aside class="toc"><h2>本文目录</h2>'+originalNav+p.sections.map((s,i)=>'<button type="button" data-part="'+i+'">'+safe(s.heading)+'</button>').join('')+'</aside></div>'
+    return '<div class="reading-layout"><article class="reading">'+back+'<div class="article-tag"><a href="#/topic/'+c.id+'">'+tag(c)+'</a></div><h1>'+safe(p.title)+'</h1><div class="byline"><span>'+author+'</span>'+meta(p)+'</div>'+intro+sections+source+'<a class="back end-back" href="#/topic/'+c.id+'">'+icon('arrow-left')+'回到'+safe(c.name)+'栏目</a></article><aside class="toc"><h2>本文目录</h2>'+p.sections.map((s,i)=>'<button type="button" data-part="'+i+'">'+safe(s.heading)+'</button>').join('')+'</aside></div>'
   }
   function about() {
     return '<article class="about reading">'+back+'<div class="overline">ABOUT</div><h1>关于栈间笔记</h1><div class="byline">季程跃 · 博客作者</div><p class="lead">这里用来沉淀技术经验，我尤其喜欢李白和毛泽东的诗词，也在这里记下日常感悟。</p><h2>我在写什么</h2><p>从算法和 Java 的基础问题出发，记录数据库、缓存、网络编程与消息队列中的取舍，也整理 Spring 和大模型 Agent 的学习笔记。</p><div class="about-topics">'+topics.map(([id,name])=>'<a href="#/topic/'+id+'">'+tag(topic[id])+'</a>').join('')+'</div><h2>个人座右铭</h2><blockquote>天行健，君子以自强不息。<br>地势坤，君子以厚德载物。</blockquote></article>'

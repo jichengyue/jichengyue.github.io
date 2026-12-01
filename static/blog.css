@@ -116,8 +116,6 @@ main:focus{outline:0}
 .verse{padding:18px 22px;border-left:2px solid var(--gold);background:var(--panel);border-radius:0 8px 8px 0}
 .reading .verse p{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;font-size:clamp(18px,2vw,21px);line-height:1.95;color:var(--text);margin:0}
 .reading .verse p:empty{height:.8em}
-.original-source .text-link{color:var(--gold);font-size:15px}
-.original-source iframe{display:block;margin-top:14px;width:100%;height:min(70vh,620px);border:1px solid var(--line);border-radius:7px;background:white;color-scheme:light}
 .reading .source{font-size:14px;color:var(--soft)}
 .source a,.end-back:hover{color:var(--gold)}
 .toc{position:sticky;top:24px;padding:15px 20px;background:var(--panel);border:1px solid var(--line);border-radius:10px}

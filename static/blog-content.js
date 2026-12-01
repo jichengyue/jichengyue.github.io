@@ -106,6 +106,23 @@ window.blogPosts = [
     "minutes": 2,
     "sections": [
       {
+        heading: "七律·长征 · 现代 · 毛泽东",
+        paragraphs: [],
+        verse: [
+          '红军不怕远征难，',
+          '万水千山只等闲。',
+          '',
+          '五岭逶迤腾细浪，',
+          '乌蒙磅礴走泥丸。',
+          '',
+          '金沙水拍云崖暖，',
+          '大渡桥横铁索寒。',
+          '',
+          '更喜岷山千里雪，',
+          '三军过后尽开颜。'
+        ]
+      },
+      {
         "heading": "在两句之间翻过山去",
         "paragraphs": [
           "毛泽东的《七律·长征》写于1935年。八句诗要容下漫长的行军，五岭与乌蒙就各占七个字。读两句的前半截，一道山绵延，一座山雄浑。读到后半截，它们忽然缩成波纹和泥丸。山名仍然响亮，山的大小却随着行军者回望的眼光变了。"
@@ -124,11 +141,7 @@ window.blogPosts = [
         ]
       }
     ],
-    "poet": "毛泽东",
-    original: {
-      label: '百度汉语',
-      url: 'https://hanyu.baidu.com/shici/detail?pid=55bbe5a1b462e979a6e3daddecd18074#poem-detail-header'
-    }
+    "poet": "毛泽东"
   },
   {
     "slug": "mao-qinyuanchun-snow",
@@ -138,6 +151,21 @@ window.blogPosts = [
     "date": "2026-12-01",
     "minutes": 2,
     "sections": [
+      {
+        heading: "沁园春·雪 · 近现代 · 毛泽东",
+        paragraphs: [],
+        verse: [
+          '北国风光，千里冰封，万里雪飘。',
+          '望长城内外，惟余莽莽；大河上下，顿失滔滔。',
+          '山舞银蛇，原驰蜡象，欲与天公试比高。',
+          '须晴日，看红装素裹，分外妖娆。',
+          '',
+          '江山如此多娇，引无数英雄竞折腰。',
+          '惜秦皇汉武，略输文采；唐宗宋祖，稍逊风骚。',
+          '一代天骄，成吉思汗，只识弯弓射大雕。',
+          '俱往矣，数风流人物，还看今朝。'
+        ]
+      },
       {
         "heading": "河静下来，山动起来",
         "paragraphs": [
@@ -157,11 +185,7 @@ window.blogPosts = [
         ]
       }
     ],
-    "poet": "毛泽东",
-    original: {
-      label: '百度汉语',
-      url: 'https://hanyu.baidu.com/shici/detail?pid=5bb2a244a97b44d8840fec723cefe6e4#poem-detail-header'
-    }
+    "poet": "毛泽东"
   },
   {
     "slug": "mao-qinyuanchun-changsha",
@@ -171,6 +195,21 @@ window.blogPosts = [
     "date": "2026-12-01",
     "minutes": 2,
     "sections": [
+      {
+        heading: "沁园春·长沙 · 近现代 · 毛泽东",
+        paragraphs: [],
+        verse: [
+          '独立寒秋，湘江北去，橘子洲头。',
+          '看万山红遍，层林尽染；漫江碧透，百舸争流。',
+          '鹰击长空，鱼翔浅底，万类霜天竞自由。',
+          '怅寥廓，问苍茫大地，谁主沉浮？',
+          '',
+          '携来百侣曾游，忆往昔峥嵘岁月稠。',
+          '恰同学少年，风华正茂；书生意气，挥斥方遒。',
+          '指点江山，激扬文字，粪土当年万户侯。',
+          '曾记否，到中流击水，浪遏飞舟？'
+        ]
+      },
       {
         "heading": "从橘子洲头看出去",
         "paragraphs": [
@@ -190,11 +229,7 @@ window.blogPosts = [
         ]
       }
     ],
-    "poet": "毛泽东",
-    original: {
-      label: '百度汉语',
-      url: 'https://hanyu.baidu.com/shici/detail?pid=a17a1b8bef5246b582058395ff58ab8a#poem-detail-header'
-    }
+    "poet": "毛泽东"
   },
   {
     slug: 'agent-loop',
