@@ -29,7 +29,11 @@ test('each article has a readable body and a unique permanent address', () => {
     for (const section of post.sections) {
       assert.ok(section.heading?.trim(), post.slug)
       assert.ok(Array.isArray(section.paragraphs), post.slug)
-      assert.ok(section.paragraphs.length || section.code?.trim(), post.slug)
+      if (section.verse) {
+        assert.ok(Array.isArray(section.verse) && section.verse.some(line => line.trim()), post.slug)
+        assert.ok(section.verse.every(line => typeof line === 'string'), post.slug)
+      }
+      assert.ok(section.paragraphs.length || section.code?.trim() || section.verse?.length, post.slug)
     }
   }
 })

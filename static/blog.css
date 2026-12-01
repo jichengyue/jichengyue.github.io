@@ -113,6 +113,11 @@ main:focus{outline:0}
 .reading p,.reading blockquote{color:#c2c9d2;font-size:16px;line-height:1.95;overflow-wrap:anywhere}
 .reading section h2,.about h2{font-size:24px;margin:33px 0 12px}
 .reading pre{overflow:auto;padding:18px 20px;background:#171e27;border:1px solid var(--line);border-radius:8px;font:13px/1.7 var(--mono);color:#d1c6ac}
+.verse{padding:18px 22px;border-left:2px solid var(--gold);background:var(--panel);border-radius:0 8px 8px 0}
+.reading .verse p{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;font-size:clamp(18px,2vw,21px);line-height:1.95;color:var(--text);margin:0}
+.reading .verse p:empty{height:.8em}
+.original-source .text-link{color:var(--gold);font-size:15px}
+.original-source iframe{display:block;margin-top:14px;width:100%;height:min(70vh,620px);border:1px solid var(--line);border-radius:7px;background:white;color-scheme:light}
 .reading .source{font-size:14px;color:var(--soft)}
 .source a,.end-back:hover{color:var(--gold)}
 .toc{position:sticky;top:24px;padding:15px 20px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
