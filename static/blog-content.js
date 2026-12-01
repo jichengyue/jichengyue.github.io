@@ -125,10 +125,9 @@ window.blogPosts = [
       }
     ],
     "poet": "毛泽东",
-    "original": {
-      "label": "人民网",
-      "url": "https://cpc.people.com.cn/GB/68742/70427/70428/4984124.html",
-      "reader": "https://ebook.dswxyjy.org.cn/dswxbooks/2023/12/15/94a3d42b-f64a-40ad-9ba0-0f94b240e811/mobile/index.html"
+    original: {
+      label: '百度汉语',
+      url: 'https://hanyu.baidu.com/shici/detail?pid=55bbe5a1b462e979a6e3daddecd18074#poem-detail-header'
     }
   },
   {
@@ -159,10 +158,9 @@ window.blogPosts = [
       }
     ],
     "poet": "毛泽东",
-    "original": {
-      "label": "央广网",
-      "url": "https://www.cnr.cn/yuleguangbo/sysh/20191016/t20191016_524817954.shtml",
-      "reader": "https://ebook.dswxyjy.org.cn/dswxbooks/2023/12/15/3cc4f08f-e296-484b-bf87-f8b5213ca1bc/mobile/index.html"
+    original: {
+      label: '百度汉语',
+      url: 'https://hanyu.baidu.com/shici/detail?pid=5bb2a244a97b44d8840fec723cefe6e4#poem-detail-header'
     }
   },
   {
@@ -193,10 +191,9 @@ window.blogPosts = [
       }
     ],
     "poet": "毛泽东",
-    "original": {
-      "label": "央广网",
-      "url": "https://www.cnr.cn/ydzs/sysh/20180927/t20180927_524371974.shtml",
-      "reader": "https://ebook.dswxyjy.org.cn/dswxbooks/2023/12/15/17c138bb-c6d9-4f35-abb2-542d20e30efc/mobile/index.html"
+    original: {
+      label: '百度汉语',
+      url: 'https://hanyu.baidu.com/shici/detail?pid=a17a1b8bef5246b582058395ff58ab8a#poem-detail-header'
     }
   },
   {

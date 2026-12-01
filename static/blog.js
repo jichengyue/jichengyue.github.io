@@ -65,7 +65,7 @@
     let originalSection = ''
     if (original && /^https:\/\//.test(original.url)) {
       const link = '<a class="text-link" href="'+safe(original.url)+'" target="_blank" rel="noopener noreferrer">'+safe(original.label)+' · 阅读全文 '+icon('arrow-up-right')+'</a>'
-      const frame = original.reader ? '<iframe title="'+safe(p.title)+'原文" src="'+safe(original.reader)+'" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-popups" loading="lazy"></iframe>' : ''
+      const frame = '<iframe title="'+safe(p.title)+'原文" src="'+safe(original.url)+'" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-popups" loading="lazy"></iframe>'
       originalSection = '<section id="part-original" class="original-source"><h2>原文</h2>'+link+frame+'</section>'
     }
     const source=p.source && /^https?:\/\//.test(p.source.url)?'<p class="source">延伸阅读 · <a href="'+safe(p.source.url)+'" target="_blank" rel="noopener noreferrer">'+safe(p.source.label)+' ↗</a></p>':''
