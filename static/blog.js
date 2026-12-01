@@ -97,7 +97,7 @@
   function search() {
     const normalize = value => value.toLocaleLowerCase().replace(/[\s·.．・]/g,'')
     const q=normalize(searchInput.value)
-    const result=posts.filter(p=>normalize([p.title,p.summary,topic[p.category].name,p.poet,p.poet==='毛泽东'?'毛主席':'',...p.sections.flatMap(s=>[s.heading,...s.paragraphs,...(s.verse || []),s.code])].join(' ')).includes(q))
+    const result=posts.filter(p=>normalize([p.title,p.summary,topic[p.category].name,p.poet,p.dynasty,p.poet==='毛泽东'?'毛主席':'',...p.sections.flatMap(s=>[s.heading,...s.paragraphs,...(s.verse || []),s.code])].join(' ')).includes(q))
     document.getElementById('search-results').innerHTML='<div class="result-heading" role="status">'+(q?'找到 '+result.length+' 篇文章':'最近文章')+'</div>'+result.slice(0,q?result.length:5).map(p=>'<a class="search-result" href="'+postUrl(p)+'">'+tag(topic[p.category])+'<strong>'+safe(p.title)+'</strong>'+icon('chevron-right')+'</a>').join('')+(!result.length?'<p class="empty">没有找到相关文章，可以试试栏目名称。</p>':'')
   }
   function openSearch() {if(dialog.open)return;searchInput.value='';search();dialog.showModal();searchInput.focus()}

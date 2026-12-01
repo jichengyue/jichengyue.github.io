@@ -3,6 +3,7 @@ window.blogPosts = [
   {
     slug: 'li-bai-jiang-jin-jiu',
     category: 'poetry',
+    dynasty: '唐',
     poet: '李白',
     title: '李白《将进酒》',
     summary: '酒席上先响起两声“君不见”。循着诗中的呼告，听一席人的欢声怎样落到末句的“愁”字。',
@@ -10,7 +11,7 @@ window.blogPosts = [
     minutes: 2,
     sections: [
       {
-        heading: '将进酒 · 唐 · 李白',
+        heading: '',
         paragraphs: [],
         verse: [
           '君不见，黄河之水天上来，奔流到海不复回。',
@@ -40,6 +41,7 @@ window.blogPosts = [
   {
     slug: 'li-bai-xing-lu-nan',
     category: 'poetry',
+    dynasty: '唐',
     poet: '李白',
     title: '李白《行路难·其一》',
     summary: '从停在半空的筷子，到海上高挂的云帆，沿着几个动词读出这首诗的起伏。',
@@ -47,7 +49,7 @@ window.blogPosts = [
     minutes: 2,
     sections: [
       {
-        heading: '行路难·其一 · 唐 · 李白',
+        heading: '',
         paragraphs: [],
         verse: [
           '金樽清酒斗十千，玉盘珍羞直万钱。',
@@ -71,6 +73,7 @@ window.blogPosts = [
   {
     slug: 'li-bai-zao-fa-bai-di-cheng',
     category: 'poetry',
+    dynasty: '唐',
     poet: '李白',
     title: '李白《早发白帝城》',
     summary: '第三句的猿声还留在耳边，第四句的山已到了身后。短短二十八字，把舟行的速度写给人听。',
@@ -78,7 +81,7 @@ window.blogPosts = [
     minutes: 1,
     sections: [
       {
-        heading: '早发白帝城 · 唐 · 李白',
+        heading: '',
         paragraphs: [],
         verse: [
           '朝辞白帝彩云间，',
@@ -100,13 +103,14 @@ window.blogPosts = [
   {
     "slug": "mao-long-march",
     "category": "poetry",
+    dynasty: '现代',
     "title": "毛泽东《七律·长征》",
     "summary": "从五岭、乌蒙读到岷山，看七言律诗如何在八句间改变山的尺度，最后把目光落到行军的人身上。",
     "date": "2026-12-01",
     "minutes": 2,
     "sections": [
       {
-        heading: "七律·长征 · 现代 · 毛泽东",
+        heading: '',
         paragraphs: [],
         verse: [
           '红军不怕远征难，',
@@ -146,13 +150,14 @@ window.blogPosts = [
   {
     "slug": "mao-qinyuanchun-snow",
     "category": "poetry",
+    dynasty: '近现代',
     "title": "毛泽东《沁园春·雪》",
     "summary": "冰封的大河安静下来，山和高原却忽然奔动。沿着几个动词，读懂雪景怎样转入咏史。",
     "date": "2026-12-01",
     "minutes": 2,
     "sections": [
       {
-        heading: "沁园春·雪 · 近现代 · 毛泽东",
+        heading: '',
         paragraphs: [],
         verse: [
           '北国风光，千里冰封，万里雪飘。',
@@ -190,13 +195,14 @@ window.blogPosts = [
   {
     "slug": "mao-qinyuanchun-changsha",
     "category": "poetry",
+    dynasty: '近现代',
     "title": "毛泽东《沁园春·长沙》",
     "summary": "一问朝向秋日江山，一问朝向旧日同伴。跟着湘江回到词的开头，听两处问句怎样互相应答。",
     "date": "2026-12-01",
     "minutes": 2,
     "sections": [
       {
-        heading: "沁园春·长沙 · 近现代 · 毛泽东",
+        heading: '',
         paragraphs: [],
         verse: [
           '独立寒秋，湘江北去，橘子洲头。',
@@ -436,6 +442,7 @@ window.blogPosts = [
   {
     slug: 'wang-wei-lu-zhai',
     category: 'poetry',
+    dynasty: '唐',
     poet: '王维',
     title: '《鹿柴》里的两次回声',
     summary: '人声落进空山，夕照落在青苔上。四句短诗，用听觉和光线写出一座山的深度。',
@@ -443,7 +450,7 @@ window.blogPosts = [
     minutes: 1,
     sections: [
       {
-        heading: '鹿柴 · 唐 · 王维',
+        heading: '',
         paragraphs: [],
         verse: [
           '空山不见人，',
@@ -511,6 +518,7 @@ window.blogPosts = [
   {
     slug: 'su-shi-ding-feng-bo',
     category: 'poetry',
+    dynasty: '北宋',
     poet: '苏轼',
     title: '读《定风波》，从脚下听起',
     summary: '苏轼把雨声、脚步和吟啸放在同一条路上。顺着“徐行”二字，读一读这一路的节奏。',
@@ -518,7 +526,7 @@ window.blogPosts = [
     minutes: 1,
     sections: [
       {
-        heading: '定风波·莫听穿林打叶声 · 北宋 · 苏轼',
+        heading: '',
         paragraphs: ['小序　　三月七日，沙湖道中遇雨，雨具先去，同行皆狼狈，余独不觉。已而遂晴，故作此。'],
         verse: [
           '莫听穿林打叶声，何妨吟啸且徐行。',

@@ -9,7 +9,7 @@ const root = path.join(__dirname, '..')
 test('the homepage has all local scripts, icons and stylesheets', () => {
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8')
   const assets = html.matchAll(/(?:href|src)="(static\/[^"]+)"/g)
-  for (const [, asset] of assets) assert.ok(fs.existsSync(path.join(root, asset)), asset)
+  for (const [, asset] of assets) assert.ok(fs.existsSync(path.join(root, asset.split('?')[0])), asset)
 })
 
 test('each article has a readable body and a unique permanent address', () => {
@@ -27,7 +27,9 @@ test('each article has a readable body and a unique permanent address', () => {
     assert.ok(post.minutes > 0)
     assert.ok(post.sections?.length, post.slug)
     for (const section of post.sections) {
-      assert.ok(section.heading?.trim(), post.slug)
+      const isPoemText = post.category === 'poetry' && section === post.sections[0] && section.verse?.length
+      if (isPoemText) assert.equal(section.heading, '', post.slug)
+      else assert.ok(section.heading?.trim(), post.slug)
       assert.ok(Array.isArray(section.paragraphs), post.slug)
       if (section.verse) {
         assert.ok(Array.isArray(section.verse) && section.verse.some(line => line.trim()), post.slug)
